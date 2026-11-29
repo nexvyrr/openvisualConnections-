@@ -1,0 +1,11 @@
+name = "nexvyr-creadores"
+main = "_worker.js"
+compatibility_date = "2025-01-01"
+
+[[durable_objects.bindings]]
+name = "ROSTER"
+class_name = "Roster"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Roster"]
